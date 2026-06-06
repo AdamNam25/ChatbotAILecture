@@ -60,3 +60,17 @@ Hãy đảm bảo máy tính bạn đã cài đặt sẵn **Node.js** (Khuyên d
 Mở Command Prompt (Windows) hoặc Terminal (macOS/Linux), di chuyển (`cd`) vào thư mục dự án vừa tải về và chạy lệnh:
 ```bash
 npm install
+### Bước 3: Cấu hình Khóa API (API Key)
+Trong thư mục gốc của dự án, đổi tên tệp .env.example thành .env, hoặc tạo một tệp tin mới mang tên .env.
+Sao chép và dán cấu hình sau vào tệp .env:
+code
+Env
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
+(Thay thế YOUR_GEMINI_API_KEY_HERE bằng khóa API của bạn đăng ký nhận từ Google AI Studio).
+### Bước 4: Khởi chạy ứng dụng
+Chạy lệnh khởi động máy chủ thử nghiệm cục bộ:
+code
+Bash
+npm run dev
+Sau khi chạy thành công, Terminal sẽ hiển thị đường link cục bộ. Bạn chỉ cần mở trình duyệt web lên và truy cập vào địa chỉ mặc định:
+👉 http://localhost:3000
