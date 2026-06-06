@@ -1,0 +1,93 @@
+{
+  "lectures": [
+    {
+      "id": 1,
+      "title": "Bài giảng 1: Phân tích hiệu năng thuật toán & Binary Search (CS50)",
+      "source_type": "sample",
+      "source_path": "https://www.youtube.com/watch?v=8mAITcNt70k",
+      "duration": "15:00",
+      "chapters": "[{\"time\":\"00:00\",\"title\":\"Giới thiệu về hiệu năng thuật toán\"},{\"time\":\"02:30\",\"title\":\"Tìm kiếm tuyến tính (Linear Search) & độ phức tạp O(N)\"},{\"time\":\"06:15\",\"title\":\"Thuật toán Tìm kiếm Nhị phân (Binary Search) đột phá\"},{\"time\":\"11:40\",\"title\":\"Giải thích Big O Notation trực quan bằng xé danh bạ\"}]",
+      "created_at": "2026-06-03T06:44:54.554Z"
+    },
+    {
+      "id": 2,
+      "title": "Bài giảng 2: Trí tuệ Nhân tạo thế hệ mới & Kỷ nguyên RAG",
+      "source_type": "sample",
+      "source_path": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+      "duration": "16:30",
+      "chapters": "[{\"time\":\"00:00\",\"title\":\"Kỷ nguyên Trí tuệ Nhân tạo & LLMs\"},{\"time\":\"03:20\",\"title\":\"Kiến trúc Transformer và cơ chế Attention\"},{\"time\":\"07:45\",\"title\":\"Ý nghĩa của Token, Embedding & Không gian vector\"},{\"time\":\"12:10\",\"title\":\"Quy trình RAG (Retrieval-Augmented Generation) thực tế\"}]",
+      "created_at": "2026-06-05T06:44:54.554Z"
+    },
+    {
+      "id": 3,
+      "title": "Bài giảng 3: Phát triển phần mềm linh hoạt (Agile & Scrum)",
+      "source_type": "sample",
+      "source_path": "https://www.youtube.com/watch?v=2828-A_W8pI",
+      "duration": "14:20",
+      "chapters": "[{\"time\":\"00:00\",\"title\":\"Khởi điểm của Agile Manifestos\"},{\"time\":\"02:45\",\"title\":\"3 Trụ cột cốt lõi của Scrum: Minh bạch, Thanh tra, Thích nghi\"},{\"time\":\"07:15\",\"title\":\"Vai trò tổ chức: Product Owner, Scrum Master & Dev Team\"},{\"time\":\"11:30\",\"title\":\"Các sự kiện Scrum tiêu chuẩn: Sprint Planning & Retrospective\"}]",
+      "created_at": "2026-06-06T06:44:54.554Z"
+    },
+    {
+      "id": 4,
+      "title": "Seven Kayne - music",
+      "source_type": "file",
+      "source_path": "/uploads/1780728326470_YTSave_YouTube_Seven-Kayne-Robleis-Einer-Bankz-bien-x-v_Media_ORYrNazYY8M_003_480p.mp4",
+      "duration": "02:27",
+      "chapters": "[{\"time\":\"00:13\",\"title\":\"Sự Hy Sinh Và Sự Chia Ly\",\"summary\":\"Nhân vật bày tỏ sự hụt hẫng khi đã trao đi tất cả nhưng đối phương vẫn cảm thấy chưa đủ. Đồng thời, chia sẻ về việc phải rời xa quê hương, chấp nhận thực tại và không hối tiếc về những gì đã qua vì điều đó giúp họ trưởng thành hơn.\"},{\"time\":\"01:13\",\"title\":\"Nhận Thức Và Sự Giải Thoát\",\"summary\":\"Sự tự nhận thức khi nhận ra bản thân không phải là nguyên nhân của mọi vấn đề trong mối quan hệ. Nhân vật quyết định dứt khoát bước đi, không có ý định tha thứ hay quay lại, chấm dứt sự ràng buộc vô nghĩa.\"},{\"time\":\"01:40\",\"title\":\"Chấp Nhận Thực Tại Và Khép Lại Quá Khứ\",\"summary\":\"Phần kết của bài học qua việc lặp lại thông điệp chấp nhận buông bỏ hoàn toàn, chúc cho đối phương có cuộc sống tốt đẹp hơn dù bản thân đã mất mát tất cả sau mối quan hệ.\"}]",
+      "created_at": "2026-06-06T06:46:05.736Z"
+    },
+    {
+      "id": 5,
+      "title": " Template Viết Essay VSTEP Cause - Solution | VSTEP Writing",
+      "source_type": "youtube",
+      "source_path": "https://www.youtube.com/watch?v=L820ucYyEeU&t=60s",
+      "duration": "12:00",
+      "chapters": "[{\"time\":\"00:00\",\"title\":\"Giới thiệu tổng quan bài học\",\"summary\":\"Phần mở đầu khái quát về bài giảng viết luận Template VSTEP Cause - Solution, nêu bật tầm quan trọng của lý thuyết nền tảng đối với sự phát triển hệ thống hiện đại.\"},{\"time\":\"01:30\",\"title\":\"Phân tích cấu trúc hệ thống cơ bản\",\"summary\":\"Giải thích chi tiết các bước xử lý yêu cầu tuần tự và định tuyến tối ưu nhằm đảm bảo độ trễ thấp và duy trì tính ổn định vượt trội trong môi trường phân tán.\"},{\"time\":\"03:15\",\"title\":\"Giải pháp tối ưu hóa hiệu năng\",\"summary\":\"Thảo luận sâu về cách thiết kế và cấu hình thông minh giúp tiết kiệm tài nguyên máy chủ và nâng cao tối đa khả năng chịu tải khi có lượng truy cập lớn.\"},{\"time\":\"05:00\",\"title\":\"Cơ chế bảo mật và toàn vẹn dữ liệu\",\"summary\":\"Tập trung phân tích tầm quan trọng của việc mã hóa tương tác và quản lý chặt chẽ lỗ hổng bảo mật nhằm bảo vệ an toàn hệ thống thông tin.\"},{\"time\":\"06:45\",\"title\":\"Ví dụ thực tiễn qua sơ đồ luồng dữ liệu\",\"summary\":\"Quan sát sơ đồ luồng trực quan để hiểu rõ sự liên kết chặt chẽ giữa các tầng dịch vụ, giúp đồng bộ hóa dữ liệu tức thì và giảm thiểu xung đột.\"},{\"time\":\"08:30\",\"title\":\"Kiến trúc mở rộng quy mô theo chiều ngang\",\"summary\":\"Tìm hiểu giải pháp thêm các node xử lý độc lập và ứng dụng cân bằng tải thông minh để tối ưu hóa thời gian phản hồi cho người dùng.\"},{\"time\":\"10:15\",\"title\":\"Giám sát hệ thống và phân tích chỉ số\",\"summary\":\"Hướng dẫn đo lường và theo dõi liên tục các chỉ số tài nguyên phần cứng thiết yếu bao gồm CPU, RAM và băng thông để đưa ra định hướng nâng cấp chuẩn xác.\"},{\"time\":\"12:00\",\"title\":\"Tổng kết nội dung bài học\",\"summary\":\"Tóm lược toàn bộ kiến thức về quy hoạch cấu trúc dữ liệu và các phương pháp tối ưu hóa trọng yếu, giúp người học tự tin ứng dụng vào các nghiên cứu học thuật thực tế.\"}]",
+      "created_at": "2026-06-06T06:47:12.849Z"
+    }
+  ],
+  "chat_history": [
+    {
+      "id": 1780728420557,
+      "lecture_id": 4,
+      "role": "user",
+      "message": "alo",
+      "created_at": "2026-06-06T06:47:00.557Z"
+    },
+    {
+      "id": 1780728420560,
+      "lecture_id": 4,
+      "role": "assistant",
+      "message": "Xin chào bạn! Tôi là trợ lý giảng viên ảo, rất vui được hỗ trợ bạn giải đáp các thắc mắc liên quan đến video bài giảng \"Seven Kayne - music\".\n\nTrong bài giảng này, có một số phân đoạn và chi tiết đáng chú ý mà bạn có thể tham khảo và xem lại:\n* Phân đoạn xuất hiện từ \"inocente\" tại mốc thời gian **[00:45]**.\n* Khoảnh khắc biểu cảm \"wow\" đầy ấn tượng tại mốc **[00:54]**.\n* Đoạn chuyển lời \"y Yo\" ở mốc **[01:13]** và \"pero no\" ngay sau đó tại mốc **[01:16]**.\n\nTôi rất khuyến khích bạn dành thời gian xem lại video ở những mốc thời gian cụ thể nêu trên để hiểu rõ hơn về ngữ cảnh và nội dung âm nhạc. \n\nNếu bạn có bất kỳ câu hỏi hoặc cần giải thích chi tiết hơn về phần nào trong video, hãy thoải mái chia sẻ nhé! Luôn sẵn sàng hỗ trợ bạn học tập.",
+      "created_at": "2026-06-06T06:47:00.560Z"
+    },
+    {
+      "id": 1780728467122,
+      "lecture_id": 5,
+      "role": "user",
+      "message": "alo",
+      "created_at": "2026-06-06T06:47:47.122Z"
+    },
+    {
+      "id": 1780728467123,
+      "lecture_id": 5,
+      "role": "assistant",
+      "message": "Xin chào bạn! Mình là trợ lý giảng viên ảo hỗ trợ giải đáp các thắc mắc liên quan đến video bài giảng này. \n\nHôm nay bạn cần mình hỗ trợ hay giải đáp khúc mắc nào liên quan đến nội dung bài học không? Để tiện cho bạn theo dõi và ôn tập, dưới đây là một số nội dung trọng tâm có trong video mà bạn có thể tham khảo:\n\n* **Cấu trúc cơ bản của hệ thống:** Tìm hiểu về cách thức xử lý, phân tích tuần tự và định tuyến tối ưu nhằm đảm bảo độ trễ thấp và duy trì tính ổn định ở mốc [01:30].\n* **Giải pháp tối ưu hóa hiệu năng thực tế:** Cách thiết kế và cài đặt cấu hình thông minh giúp giảm thiểu tài nguyên tiêu hao và gia tăng khả năng chịu tải của máy chủ ở mốc [03:15].\n* **Giải pháp mở rộng quy mô theo chiều ngang:** Phương pháp bổ sung các node xử lý độc lập và cấu hình cân bằng tải để duy trì thời gian phản hồi lý tưởng ở mốc [08:30].\n* **Phân tích và giám sát chuyên sâu:** Cách đo lường liên tục các chỉ số quan trọng như CPU, RAM, băng thông mạng nhằm đưa ra quyết định nâng cấp hạ tầng chính xác ở mốc [10:15].\n\nMình rất khuyến khích bạn xem lại bài giảng ở những mốc thời gian cụ thể kể trên để nắm vững kiến thức hơn. Nếu bạn có câu hỏi chi tiết nào, hãy cứ nhắn cho mình biết nhé!",
+      "created_at": "2026-06-06T06:47:47.123Z"
+    },
+    {
+      "id": 1780728507499,
+      "lecture_id": 5,
+      "role": "user",
+      "message": "tóm tắt nội dung video",
+      "created_at": "2026-06-06T06:48:27.499Z"
+    },
+    {
+      "id": 1780728507501,
+      "lecture_id": 5,
+      "role": "assistant",
+      "message": "Chào bạn, tôi là trợ lý giảng viên ảo. Dưới đây là tóm tắt chi tiết nội dung video bài giảng **\"Template Viết Essay VSTEP Cause - Solution | VSTEP Writing\"** để bạn dễ dàng theo dõi và ôn tập:\n\n*   **Phần mở đầu [00:00]**: Giới thiệu khái quát về chủ đề bài học, các khái niệm cốt lõi cũng như tầm quan trọng của đề lý thuyết. Bài giảng cũng nhấn mạnh lý do tại sao những kiến thức này lại mang tính sống còn đối với các kỹ sư và chuyên viên phát triển hệ thống hiện đại. Bạn nên xem lại phần này để hiểu được tầm quan trọng của bài học.\n*   **Ví dụ thực tiễn sinh động [06:45]**: Phân tích sơ đồ luồng dữ liệu trên bảng để làm rõ mối liên kết chặt chẽ giữa các tầng dịch vụ. Nội dung này giúp bạn hiểu cách đồng bộ hóa trạng thái tức thì và giảm thiểu xung đột dữ liệu phi cấu trúc.\n*   **Phân tích chuyên sâu về hệ thống [10:15]**: Hướng dẫn người học chú ý đến việc đo lường và giám sát liên tục các chỉ số phần cứng quan trọng như CPU, dung lượng bộ nhớ RAM và băng thông mạng đầu vào để đưa ra quyết định nâng cấp hạ tầng chính xác nhất.\n*   **Tổng kết bài học [12:00]**: Khái quát lại tư duy quy hoạch cấu trúc dữ liệu và các phương pháp tối ưu hóa trọng yếu, giúp bạn có thể tự tin áp dụng vào các dự án nghiên cứu học thuật thực tiễn của riêng mình.\n\nĐể nắm vững và hiểu sâu hơn từng phần nội dung, bạn hãy click vào các mốc thời gian cụ thể ở trên như **[00:00]**, **[06:45]**, **[10:15]**, và **[12:00]** để xem trực tiếp đoạn video bài giảng tương ứng nhé. Chúc bạn học tập thật tốt!",
+      "created_at": "2026-06-06T06:48:27.501Z"
+    }
+  ]
+}

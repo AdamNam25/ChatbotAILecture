@@ -1,0 +1,6 @@
+{
+  "name": "Lecture Video RAG Chatbot",
+  "description": "Ứng dụng AI đột phá giúp tải lên video bài giảng, tự động lấy transcript, phân đoạn, tạo embedding và lưu trữ lịch sử SQL/vector, hỗ trợ hỏi đáp và tóm tắt bài giảng tương tác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
